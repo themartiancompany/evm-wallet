@@ -105,7 +105,64 @@ tools is hosted on
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
 
+
+## Manuals
+
+Manual entries for the wallet
+can be consulted using the `man` utility and are
+automatically installed with the program.
+
+```bash
+man \
+  evm-wallet
+```
+
+The library manuals can be browsed in HTML format on
+[`evm-wallet.man.humaninstrumentalityproject.org`](
+  https://evm-wallet.man.humaninstrumentalityproject.org).
+
+A mirror is available on the
+[Github Pages](
+  https://themartiancompany.github.io/evm-wallet-man). 
+of the `man` documentation source code
+submodule Github mirror from The Martian Company at
+[`evm-wallet-man`](
+  https://github.com/themartiancompany/evm-wallet-man).
+
+A source code mirror can instead be found on
+[`themartiancompany/crash-js`](
+  https://github.com/themartiancompany/crash-js).
+
+
+## Contributing
+
+Bugs can be reported on the
+[issues tracker](
+  https://github.com/themartiancompany/evm-wallet/issues)
+of
+[Gur](
+  https://github.com/themartiancompany/gur)
+source repository
+[mirror](
+  https://github.com/themartiancompany/evm-wallet)
+for the software now.
+
+The Javascript implementation uses ESLint to build so all
+merge requests are of course required
+to pass the test.
+
+Contributing to the software may be eligible
+to a free purchase of the corresponding
+[Ur](
+  https://ur.humaninstrumentalityproject.org)
+for the package by
+[The Martian Company](
+  https://github.com/themartiancompany).
+
+
 ## License
 
-This program is released by Pellegrino Prevete under the terms
-of the GNU Affero General Public License version 3.
+EVM Wallet is released by Pellegrino Prevete under the terms
+of the
+[GNU Affero General Public License version 3](
+  COPYING).
