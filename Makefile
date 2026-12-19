@@ -508,6 +508,19 @@ install-man:
 	  "man/mkseed.1.rst" \
 	  "$(MAN_DIR)/man1/mkseed.1"
 
+publish: publish-gh-pages
+
+publish-gh-pages:
+
+	make \
+	  "gh-pages"; \
+	cd \
+	  "$(BUILD_HTML_DIR)"; \
+	git \
+	  push \
+	    "origin-$(_GITHUB_NS)" \
+	    "gh-pages";
+
 uninstall-scripts:
 
 	if [[ "$(_NODE)" == "true" ]]; then \
